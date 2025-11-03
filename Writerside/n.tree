@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE instance-profile
+        SYSTEM "https://resources.jetbrains.com/writerside/1.0/product-profile.dtd">
+
+<instance-profile id="n"
+                 name="Notes"
+                 start-page="starter-topic.md">
+
+    <toc-element topic="Middlewares.md"/>
+    <toc-element topic="login-store-logic.md"/>
+    <toc-element topic="Redirect-helper-method.md"/>
+    <toc-element topic="logout-logic.md"/>
+    <toc-element topic="Createing-Symlinks-to-storage.md"/>
+    <toc-element topic="store-controller-method-and-storing-a-file-or-image.md"/>
+    <toc-element topic="session-helper-method.md"/>
+    <toc-element topic="What-is-Redis.md"/>
+    <toc-element topic="Little-of-Alipine-js.md"/>
+    <toc-element topic="PHP-Null-Coalescing-Assignment-Operator.md"/>
+    <toc-element topic="TailwindCss-most-used.md"/>
+    <toc-element topic="Tinker.md"/>
+    <toc-element topic="Database-check-status.md"/>
+    <toc-element topic="Creating-migration-and-managing.md"/>
+    <toc-element topic="using-terciary-Elvis-and-other-conditionals.md"/>
+    <toc-element topic="Secure-TLS-in-linux.md"/>
+    <toc-element topic="Laravel-directory-structure-analogy.md"/>
+    <toc-element topic="Facades-Routes.md"/>
+    <toc-element topic="Request-types.md"/>
+    <toc-element topic="Reponse.md"/>
+    <toc-element topic="Passing-Data-to-Views.md"/>
+    <toc-element topic="Blade-Templates-directives.md"/>
+    <toc-element topic="ForEach-loops-and-insides.md"/>
+    <toc-element topic="starter-topic.md"/>
+</instance-profile>
